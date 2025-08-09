@@ -1,0 +1,1423 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📚 VaBien Akademi - İspanyolca Günler, Aylar ve Mevsimler Testi</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Roboto+Slab:wght@300;400;500;600;700;800&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+        
+        :root {
+            --primary-black: #1a1a1a;
+            --secondary-black: #2d2d2d;
+            --accent-white: #ffffff;
+            --bright-yellow: #ffd700;
+            --warm-orange: #ff8c42;
+            --royal-blue: #4a90e2;
+            --light-blue: #87ceeb;
+            --dark-blue: #2c5aa0;
+            --soft-yellow: #fff4a3;
+            --light-orange: #ffb366;
+            --gradient-yellow: linear-gradient(135deg, #ffd700 0%, #ffed4e 100%);
+            --gradient-orange: linear-gradient(135deg, #ff8c42 0%, #ff6b35 100%);
+            --gradient-blue: linear-gradient(135deg, #4a90e2 0%, #357abd 100%);
+            --gradient-mixed: linear-gradient(135deg, #4a90e2 0%, #ffd700 50%, #ff8c42 100%);
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: var(--accent-white);
+            background: var(--primary-black);
+            min-height: 100vh;
+            padding: 15px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: var(--secondary-black);
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.5),
+                        0 0 0 2px var(--royal-blue);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: var(--gradient-mixed);
+            color: var(--primary-black);
+            padding: 50px 40px;
+            text-align: center;
+            position: relative;
+        }
+        
+        .header h1 {
+            font-family: 'Roboto Slab', serif;
+            font-size: clamp(2.5rem, 6vw, 4rem);
+            margin-bottom: 20px;
+            font-weight: 800;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .header p {
+            font-size: clamp(1.2rem, 3vw, 1.6rem);
+            font-weight: 600;
+            opacity: 0.9;
+        }
+        
+        .warning {
+            background: var(--gradient-orange);
+            color: var(--primary-black);
+            padding: 25px;
+            text-align: center;
+            font-weight: 700;
+            font-size: clamp(1rem, 2.5vw, 1.2rem);
+            border-bottom: 3px solid var(--warm-orange);
+        }
+        
+        .download-info {
+            background: var(--gradient-blue);
+            color: var(--accent-white);
+            padding: 30px;
+            text-align: center;
+            border-bottom: 3px solid var(--royal-blue);
+        }
+        
+        .download-info h3 {
+            margin-bottom: 15px;
+            font-weight: 700;
+            font-size: clamp(1.3rem, 3vw, 1.8rem);
+        }
+        
+        .download-info p {
+            font-weight: 500;
+            font-size: clamp(1rem, 2.5vw, 1.3rem);
+        }
+        
+        .student-info {
+            background: var(--secondary-black);
+            padding: 40px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            border-bottom: 2px solid var(--royal-blue);
+        }
+        
+        .info-group input {
+            width: 100%;
+            padding: 20px 25px;
+            border: 2px solid var(--royal-blue);
+            border-radius: 12px;
+            font-size: clamp(16px, 3vw, 20px);
+            transition: all 0.3s ease;
+            background: var(--primary-black);
+            color: var(--accent-white);
+            font-weight: 600;
+        }
+        
+        .info-group input:focus {
+            outline: none;
+            border-color: var(--bright-yellow);
+            box-shadow: 0 0 0 3px rgba(255, 215, 0, 0.2);
+            transform: translateY(-2px);
+        }
+        
+        .info-group input[readonly] {
+            background: var(--secondary-black);
+            border-color: var(--warm-orange);
+            color: var(--warm-orange);
+        }
+        
+        .test-content {
+            padding: 50px 40px;
+            background: var(--primary-black);
+        }
+        
+        .section {
+            margin-bottom: 60px;
+            padding: 40px;
+            border-radius: 15px;
+            background: var(--secondary-black);
+            border: 2px solid transparent;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            position: relative;
+        }
+        
+        .section:nth-child(1) { 
+            border-color: var(--bright-yellow);
+            box-shadow: 0 10px 30px rgba(255, 215, 0, 0.1);
+        }
+        .section:nth-child(2) { 
+            border-color: var(--warm-orange);
+            box-shadow: 0 10px 30px rgba(255, 140, 66, 0.1);
+        }
+        .section:nth-child(3) { 
+            border-color: var(--royal-blue);
+            box-shadow: 0 10px 30px rgba(74, 144, 226, 0.1);
+        }
+        .section:nth-child(4) { 
+            border-color: var(--light-blue);
+            box-shadow: 0 10px 30px rgba(135, 206, 235, 0.1);
+        }
+        
+        .section h2 {
+            color: var(--accent-white);
+            margin-bottom: 35px;
+            font-size: clamp(1.8rem, 4vw, 2.5rem);
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            font-weight: 800;
+            font-family: 'Roboto Slab', serif;
+        }
+        
+        .section:nth-child(1) h2 { color: var(--bright-yellow); }
+        .section:nth-child(2) h2 { color: var(--warm-orange); }
+        .section:nth-child(3) h2 { color: var(--royal-blue); }
+        .section:nth-child(4) h2 { color: var(--light-blue); }
+        
+        .question {
+            margin-bottom: 40px;
+            padding: 35px;
+            background: var(--primary-black);
+            border-radius: 12px;
+            border: 1px solid var(--royal-blue);
+            transition: all 0.3s ease;
+        }
+        
+        .question:hover {
+            border-color: var(--bright-yellow);
+            box-shadow: 0 5px 20px rgba(255, 215, 0, 0.1);
+            transform: translateY(-2px);
+        }
+        
+        .question h3 {
+            margin-bottom: 25px;
+            color: var(--accent-white);
+            font-size: clamp(1.1rem, 3vw, 1.4rem);
+            font-weight: 700;
+            line-height: 1.6;
+        }
+        
+        .options {
+            display: grid;
+            gap: 15px;
+        }
+        
+        .option {
+            display: flex;
+            align-items: center;
+            padding: 20px 25px;
+            border: 2px solid var(--royal-blue);
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            background: var(--secondary-black);
+            min-height: 70px;
+            font-size: clamp(16px, 3vw, 18px);
+        }
+        
+        .option:hover {
+            border-color: var(--bright-yellow);
+            background: rgba(255, 215, 0, 0.1);
+            transform: translateX(5px);
+        }
+        
+        .option input[type="radio"] {
+            width: 24px;
+            height: 24px;
+            margin-right: 20px;
+            accent-color: var(--bright-yellow);
+            cursor: pointer;
+        }
+        
+        .option label {
+            cursor: pointer;
+            font-weight: 600;
+            flex: 1;
+            user-select: none;
+            color: var(--accent-white);
+        }
+        
+        .option input[type="radio"]:checked + label {
+            color: var(--bright-yellow);
+            font-weight: 700;
+        }
+        
+        .option:has(input[type="radio"]:checked) {
+            border-color: var(--bright-yellow);
+            background: rgba(255, 215, 0, 0.15);
+            box-shadow: 0 5px 15px rgba(255, 215, 0, 0.2);
+            transform: translateX(10px);
+        }
+        
+        .text-input {
+            display: grid;
+            gap: 20px;
+        }
+        
+        .text-question {
+            display: grid;
+            grid-template-columns: auto 1fr;
+            align-items: center;
+            gap: 25px;
+            padding: 25px;
+            background: var(--primary-black);
+            border-radius: 10px;
+            border: 1px solid var(--royal-blue);
+            min-height: 75px;
+        }
+        
+        .text-question:hover {
+            border-color: var(--warm-orange);
+            box-shadow: 0 3px 15px rgba(255, 140, 66, 0.1);
+        }
+        
+        .text-question label {
+            font-weight: 700;
+            min-width: 160px;
+            font-size: clamp(15px, 3vw, 17px);
+            color: var(--warm-orange);
+        }
+        
+        .text-question input {
+            padding: 15px 20px;
+            border: 2px solid var(--royal-blue);
+            border-radius: 8px;
+            font-size: clamp(16px, 3vw, 18px);
+            transition: all 0.3s ease;
+            background: var(--secondary-black);
+            color: var(--accent-white);
+            font-weight: 600;
+        }
+        
+        .text-question input:focus {
+            outline: none;
+            border-color: var(--bright-yellow);
+            box-shadow: 0 0 0 3px rgba(255, 215, 0, 0.2);
+            background: var(--primary-black);
+        }
+        
+        .matching {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 25px;
+            margin-top: 25px;
+        }
+        
+        .matching-item {
+            display: grid;
+            grid-template-columns: auto 1fr;
+            align-items: center;
+            gap: 25px;
+            padding: 25px;
+            background: var(--primary-black);
+            border-radius: 10px;
+            border: 1px solid var(--royal-blue);
+            min-height: 75px;
+        }
+        
+        .matching-item:hover {
+            border-color: var(--warm-orange);
+            box-shadow: 0 3px 15px rgba(255, 140, 66, 0.1);
+        }
+        
+        .matching-item label {
+            font-weight: 700;
+            min-width: 140px;
+            font-size: clamp(15px, 3vw, 17px);
+            color: var(--warm-orange);
+        }
+        
+        .matching-item select {
+            padding: 15px 20px;
+            border: 2px solid var(--royal-blue);
+            border-radius: 8px;
+            font-size: clamp(15px, 3vw, 17px);
+            background: var(--secondary-black);
+            color: var(--accent-white);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: 600;
+        }
+        
+        .matching-item select:focus {
+            outline: none;
+            border-color: var(--bright-yellow);
+            box-shadow: 0 0 0 3px rgba(255, 215, 0, 0.2);
+        }
+        
+        .buttons {
+            text-align: center;
+            margin-top: 60px;
+            padding: 50px;
+            background: var(--secondary-black);
+            border-radius: 15px;
+            border: 2px solid var(--royal-blue);
+        }
+        
+        .btn {
+            padding: 20px 50px;
+            margin: 20px;
+            border: none;
+            border-radius: 12px;
+            font-size: clamp(18px, 3vw, 22px);
+            font-weight: 800;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            min-width: 250px;
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .btn-primary {
+            background: var(--gradient-yellow);
+            color: var(--primary-black);
+            box-shadow: 0 5px 20px rgba(255, 215, 0, 0.3);
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0 10px 30px rgba(255, 215, 0, 0.4);
+        }
+        
+        .btn-secondary {
+            background: var(--gradient-orange);
+            color: var(--accent-white);
+            box-shadow: 0 5px 20px rgba(255, 140, 66, 0.3);
+        }
+        
+        .btn-secondary:hover {
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0 10px 30px rgba(255, 140, 66, 0.4);
+        }
+        
+        .results {
+            display: none;
+            padding: 50px;
+            background: var(--gradient-blue);
+            color: var(--accent-white);
+            border-radius: 15px;
+            margin-top: 50px;
+            text-align: center;
+            box-shadow: 0 15px 40px rgba(74, 144, 226, 0.3);
+        }
+        
+        .results h2 {
+            font-family: 'Roboto Slab', serif;
+            font-size: clamp(2.5rem, 6vw, 4rem);
+            margin-bottom: 40px;
+            font-weight: 900;
+        }
+        
+        .score {
+            font-size: clamp(4rem, 10vw, 6rem);
+            font-weight: 900;
+            margin: 40px 0;
+            color: var(--bright-yellow);
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .grade {
+            font-size: clamp(1.5rem, 4vw, 2rem);
+            padding: 25px 50px;
+            background: rgba(255,255,255,0.2);
+            border-radius: 12px;
+            margin: 40px 0;
+            border: 2px solid rgba(255,255,255,0.3);
+            font-weight: 700;
+        }
+        
+        .timer {
+            position: fixed;
+            top: 25px;
+            right: 25px;
+            background: var(--primary-black);
+            color: var(--bright-yellow);
+            padding: 20px 25px;
+            border-radius: 12px;
+            font-size: clamp(1.2rem, 3vw, 1.6rem);
+            font-weight: 800;
+            z-index: 1000;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            border: 2px solid var(--bright-yellow);
+        }
+        
+        /* Mobile optimizations */
+        @media (max-width: 768px) {
+            .container {
+                margin: 8px;
+                border-radius: 15px;
+            }
+            
+            .matching {
+                grid-template-columns: 1fr;
+            }
+            
+            .student-info {
+                grid-template-columns: 1fr;
+                padding: 25px;
+            }
+            
+            .btn {
+                display: block;
+                width: calc(100% - 40px);
+                margin: 15px auto;
+                min-width: unset;
+            }
+            
+            .timer {
+                position: relative;
+                top: auto;
+                right: auto;
+                text-align: center;
+                margin-bottom: 25px;
+                width: calc(100% - 20px);
+                margin-left: 10px;
+                margin-right: 10px;
+            }
+            
+            .text-question {
+                grid-template-columns: 1fr;
+                gap: 20px;
+                text-align: left;
+            }
+            
+            .text-question label {
+                min-width: unset;
+            }
+            
+            .matching-item {
+                grid-template-columns: 1fr;
+                gap: 20px;
+                text-align: left;
+            }
+            
+            .matching-item label {
+                min-width: unset;
+            }
+            
+            .option {
+                min-height: 75px;
+                padding: 25px;
+            }
+        }
+        
+        /* Animation for loading */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .section {
+            animation: fadeInUp 0.6s ease-out;
+        }
+        
+        .section:nth-child(1) { animation-delay: 0.1s; }
+        .section:nth-child(2) { animation-delay: 0.2s; }
+        .section:nth-child(3) { animation-delay: 0.3s; }
+        .section:nth-child(4) { animation-delay: 0.4s; }
+        
+        /* Accessibility improvements */
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+        
+        /* High contrast mode support */
+        @media (prefers-contrast: high) {
+            .option {
+                border-width: 3px;
+            }
+            
+            .option:hover,
+            .option:has(input[type="radio"]:checked) {
+                border-width: 4px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="timer" id="timer">⏱️ 45:00</div>
+    
+    <div class="container">
+        <div class="header">
+            <h1>📚 İspanyolca Günler, Aylar ve Mevsimler Testi</h1>
+            <p>VaBien Akademi - Profesyonel Test Sistemi 🎯</p>
+        </div>
+        
+        <div class="warning">
+            ⚠️ Bu bir VaBien Akademi içeriğidir. İzinsiz paylaşılamaz veya dağıtılamaz.
+        </div>
+        
+        <div class="download-info">
+            <h3>💾 Dosya Olarak Kaydetme Talimatları</h3>
+            <p>Bu sayfayı <strong>"Ctrl+S"</strong> ile <strong>"VaBien_İspanyolca_Testi.html"</strong> olarak kaydedin ve öğrencilerinizle paylaşın!</p>
+        </div>
+        
+        <div class="student-info">
+            <div class="info-group">
+                <input type="text" id="studentName" placeholder="👤 Öğrenci Adınızı Girin">
+            </div>
+            <div class="info-group">
+                <input type="date" id="testDate">
+            </div>
+            <div class="info-group">
+                <input type="text" value="⏱️ Test Süresi: 45 Dakika" readonly>
+            </div>
+            <div class="info-group">
+                <input type="text" value="📊 Toplam Puan: 100" readonly>
+            </div>
+        </div>
+        
+        <div class="test-content">
+            <!-- BÖLÜM I: GÜNLER -->
+            <div class="section">
+                <h2>📅 BÖLÜM I: GÜNLER (Los días de la semana) - 25 puan</h2>
+                
+                <div class="question">
+                    <h3>1. "Pazartesi" İspanyolca'da nasıl söylenir? (3 puan)</h3>
+                    <div class="options">
+                        <div class="option">
+                            <input type="radio" name="q1" value="a" id="q1a">
+                            <label for="q1a">a) martes</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" name="q1" value="b" id="q1b">
+                            <label for="q1b">b) miércoles</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" name="q1" value="c" id="q1c">
+                            <label for="q1c">c) lunes</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" name="q1" value="d" id="q1d">
+                            <label for="q1d">d) jueves</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <h3>2. "El domingo" ne anlama gelir? (3 puan)</h3>
+                    <div class="options">
+                        <div class="option">
+                            <input type="radio" name="q2" value="a" id="q2a">
+                            <label for="q2a">a) Cumartesi</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" name="q2" value="b" id="q2b">
+                            <label for="q2b">b) Pazar</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" name="q2" value="c" id="q2c">
+                            <label for="q2c">c) Cuma</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" name="q2" value="d" id="q2d">
+                            <label for="q2d">d) Pazartesi</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <h3>3. Hangi gün hafta sonuna aittir? (3 puan)</h3>
+                    <div class="options">
+                        <div class="option">
+                            <input type="radio" name="q3" value="a" id="q3a">
+                            <label for="q3a">a) miércoles</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" name="q3" value="b" id="q3b">
+                            <label for="q3b">b) viernes</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" name="q3" value="c" id="q3c">
+                            <label for="q3c">c) sábado</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" name="q3" value="d" id="q3d">
+                            <label for="q3d">d) lunes</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <h3>4. "Jueves" hangi günü ifade eder? (3 puan)</h3>
+                    <div class="options">
+                        <div class="option">
+                            <input type="radio" name="q4" value="a" id="q4a">
+                            <label for="q4a">a) Çarşamba</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" name="q4" value="b" id="q4b">
+                            <label for="q4b">b) Cuma</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" name="q4" value="c" id="q4c">
+                            <label for="q4c">c) Cumartesi</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" name="q4" value="d" id="q4d">
+                            <label for="q4d">d) Perşembe</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <h3>5. Alfabetik sıraya göre ilk gelen gün hangisidir? (3 puan)</h3>
+                    <div class="options">
+                        <div class="option">
+                            <input type="radio" name="q5" value="a" id="q5a">
+                            <label for="q5a">a) domingo</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" name="q5" value="b" id="q5b">
+                            <label for="q5b">b) lunes</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" name="q5" value="c" id="q5c">
+                            <label for="q5c">c) martes</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" name="q5" value="d" id="q5d">
+                            <label for="q5d">d) miércoles</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <h3>Boşluk Doldurma Soruları (5x2=10 puan)</h3>
+                    <div class="text-input">
+                        <div class="text-question">
+                            <label>6. L_____ (Pazartesi):</label>
+                            <input type="text" id="q6" placeholder="Eksik harfleri tamamlayın">
+                        </div>
+                        <div class="text-question">
+                            <label>7. M_____ (Salı):</label>
+                            <input type="text" id="q7" placeholder="Eksik harfleri tamamlayın">
+                        </div>
+                        <div class="text-question">
+                            <label>8. V_____ (Cuma):</label>
+                            <input type="text" id="q8" placeholder="Eksik harfleri tamamlayın">
+                        </div>
+                        <div class="text-question">
+                            <label>9. S_____ (Cumartesi):</label>
+                            <input type="text" id="q9" placeholder="Eksik harfleri tamamlayın">
+                        </div>
+                        <div class="text-question">
+                            <label>10. D_____ (Pazar):</label>
+                            <input type="text" id="q10" placeholder="Eksik harfleri tamamlayın">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BÖLÜM II: AYLAR -->
+            <div class="section">
+                <h2>🗓️ BÖLÜM II: AYLAR (Los meses del año) - 35 puan</h2>
+                
+                <div class="question">
+                    <h3>Eşleştirme Soruları (10x2=20 puan)</h3>
+                    <p style="margin-bottom: 30px; font-weight: 600; color: var(--warm-orange); font-size: 1.1rem;">Sol taraftaki İspanyolca ayları, sağ taraftaki Türkçe karşılıklarıyla eşleştirin:</p>
+                    <div class="matching">
+                        <div class="matching-item">
+                            <label>11. enero:</label>
+                            <select id="q11">
+                                <option value="">-- Seçiniz --</option>
+                                <option value="a">Haziran</option>
+                                <option value="b">Eylül</option>
+                                <option value="c">Ocak</option>
+                                <option value="d">Mart</option>
+                                <option value="e">Ağustos</option>
+                                <option value="f">Mayıs</option>
+                                <option value="g">Aralık</option>
+                                <option value="h">Kasım</option>
+                                <option value="i">Ekim</option>
+                                <option value="j">Şubat</option>
+                            </select>
+                        </div>
+                        <div class="matching-item">
+                            <label>12. marzo:</label>
+                            <select id="q12">
+                                <option value="">-- Seçiniz --</option>
+                                <option value="a">Haziran</option>
+                                <option value="b">Eylül</option>
+                                <option value="c">Ocak</option>
+                                <option value="d">Mart</option>
+                                <option value="e">Ağustos</option>
+                                <option value="f">Mayıs</option>
+                                <option value="g">Aralık</option>
+                                <option value="h">Kasım</option>
+                                <option value="i">Ekim</option>
+                                <option value="j">Şubat</option>
+                            </select>
+                        </div>
+                        <div class="matching-item">
+                            <label>13. mayo:</label>
+                            <select id="q13">
+                                <option value="">-- Seçiniz --</option>
+                                <option value="a">Haziran</option>
+                                <option value="b">Eylül</option>
+                                <option value="c">Ocak</option>
+                                <option value="d">Mart</option>
+                                <option value="e">Ağustos</option>
+                                <option value="f">Mayıs</option>
+                                <option value="g">Aralık</option>
+                                <option value="h">Kasım</option>
+                                <option value="i">Ekim</option>
+                                <option value="j">Şubat</option>
+                            </select>
+                        </div>
+                        <div class="matching-item">
+                            <label>14. junio:</label>
+                            <select id="q14">
+                                <option value="">-- Seçiniz --</option>
+                                <option value="a">Haziran</option>
+                                <option value="b">Eylül</option>
+                                <option value="c">Ocak</option>
+                                <option value="d">Mart</option>
+                                <option value="e">Ağustos</option>
+                                <option value="f">Mayıs</option>
+                                <option value="g">Aralık</option>
+                                <option value="h">Kasım</option>
+                                <option value="i">Ekim</option>
+                                <option value="j">Şubat</option>
+                            </select>
+                        </div>
+                        <div class="matching-item">
+                            <label>15. agosto:</label>
+                            <select id="q15">
+                                <option value="">-- Seçiniz --</option>
+                                <option value="a">Haziran</option>
+                                <option value="b">Eylül</option>
+                                <option value="c">Ocak</option>
+                                <option value="d">Mart</option>
+                                <option value="e">Ağustos</option>
+                                <option value="f">Mayıs</option>
+                                <option value="g">Aralık</option>
+                                <option value="h">Kasım</option>
+                                <option value="i">Ekim</option>
+                                <option value="j">Şubat</option>
+                            </select>
+                        </div>
+                        <div class="matching-item">
+                            <label>16. septiembre:</label>
+                            <select id="q16">
+                                <option value="">-- Seçiniz --</option>
+                                <option value="a">Haziran</option>
+                                <option value="b">Eylül</option>
+                                <option value="c">Ocak</option>
+                                <option value="d">Mart</option>
+                                <option value="e">Ağustos</option>
+                                <option value="f">Mayıs</option>
+                                <option value="g">Aralık</option>
+                                <option value="h">Kasım</option>
+                                <option value="i">Ekim</option>
+                                <option value="j">Şubat</option>
+                            </select>
+                        </div>
+                        <div class="matching-item">
+                            <label>17. octubre:</label>
+                            <select id="q17">
+                                <option value="">-- Seçiniz --</option>
+                                <option value="a">Haziran</option>
+                                <option value="b">Eylül</option>
+                                <option value="c">Ocak</option>
+                                <option value="d">Mart</option>
+                                <option value="e">Ağustos</option>
+                                <option value="f">Mayıs</option>
+                                <option value="g">Aralık</option>
+                                <option value="h">Kasım</option>
+                                <option value="i">Ekim</option>
+                                <option value="j">Şubat</option>
+                            </select>
+                        </div>
+                        <div class="matching-item">
+                            <label>18. noviembre:</label>
+                            <select id="q18">
+                                <option value="">-- Seçiniz --</option>
+                                <option value="a">Haziran</option>
+                                <option value="b">Eylül</option>
+                                <option value="c">Ocak</option>
+                                <option value="d">Mart</option>
+                                <option value="e">Ağustos</option>
+                                <option value="f">Mayıs</option>
+                                <option value="g">Aralık</option>
+                                <option value="h">Kasım</option>
+                                <option value="i">Ekim</option>
+                                <option value="j">Şubat</option>
+                            </select>
+                        </div>
+                        <div class="matching-item">
+                            <label>19. diciembre:</label>
+                            <select id="q19">
+                                <option value="">-- Seçiniz --</option>
+                                <option value="a">Haziran</option>
+                                <option value="b">Eylül</option>
+                                <option value="c">Ocak</option>
+                                <option value="d">Mart</option>
+                                <option value="e">Ağustos</option>
+                                <option value="f">Mayıs</option>
+                                <option value="g">Aralık</option>
+                                <option value="h">Kasım</option>
+                                <option value="i">Ekim</option>
+                                <option value="j">Şubat</option>
+                            </select>
+                        </div>
+                        <div class="matching-item">
+                            <label>20. febrero:</label>
+                            <select id="q20">
+                                <option value="">-- Seçiniz --</option>
+                                <option value="a">Haziran</option>
+                                <option value="b">Eylül</option>
+                                <option value="c">Ocak</option>
+                                <option value="d">Mart</option>
+                                <option value="e">Ağustos</option>
+                                <option value="f">Mayıs</option>
+                                <option value="g">Aralık</option>
+                                <option value="h">Kasım</option>
+                                <option value="i">Ekim</option>
+                                <option value="j">Şubat</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <h3>Çeviri Soruları (5x3=15 puan)</h3>
+                    <p style="margin-bottom: 30px; font-weight: 600; color: var(--warm-orange); font-size: 1.1rem;">Aşağıdaki Türkçe ayları İspanyolca'ya çevirin:</p>
+                    <div class="text-input">
+                        <div class="text-question">
+                            <label>21. Nisan:</label>
+                            <input type="text" id="q21" placeholder="İspanyolca karşılığını yazın">
+                        </div>
+                        <div class="text-question">
+                            <label>22. Temmuz:</label>
+                            <input type="text" id="q22" placeholder="İspanyolca karşılığını yazın">
+                        </div>
+                        <div class="text-question">
+                            <label>23. Eylül:</label>
+                            <input type="text" id="q23" placeholder="İspanyolca karşılığını yazın">
+                        </div>
+                        <div class="text-question">
+                            <label>24. Kasım:</label>
+                            <input type="text" id="q24" placeholder="İspanyolca karşılığını yazın">
+                        </div>
+                        <div class="text-question">
+                            <label>25. Şubat:</label>
+                            <input type="text" id="q25" placeholder="İspanyolca karşılığını yazın">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BÖLÜM III: MEVSİMLER -->
+            <div class="section">
+                <h2>🌸 BÖLÜM III: MEVSİMLER (Las estaciones del año) - 20 puan</h2>
+                
+                <div class="question">
+                    <h3>26. "Primavera" hangi mevsimi ifade eder? (3 puan)</h3>
+                    <div class="options">
+                        <div class="option">
+                            <input type="radio" name="q26" value="a" id="q26a">
+                            <label for="q26a">a) İlkbahar</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" name="q26" value="b" id="q26b">
+                            <label for="q26b">b) Kış</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" name="q26" value="c" id="q26c">
+                            <label for="q26c">c) Sonbahar</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" name="q26" value="d" id="q26d">
+                            <label for="q26d">d) Yaz</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <h3>27. "Invierno" ne anlama gelir? (3 puan)</h3>
+                    <div class="options">
+                        <div class="option">
+                            <input type="radio" name="q27" value="a" id="q27a">
+                            <label for="q27a">a) Yaz</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" name="q27" value="b" id="q27b">
+                            <label for="q27b">b) Kış</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" name="q27" value="c" id="q27c">
+                            <label for="q27c">c) Sonbahar</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" name="q27" value="d" id="q27d">
+                            <label for="q27d">d) İlkbahar</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <h3>28. "Verano" hangi mevsimdir? (3 puan)</h3>
+                    <div class="options">
+                        <div class="option">
+                            <input type="radio" name="q28" value="a" id="q28a">
+                            <label for="q28a">a) Kış</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" name="q28" value="b" id="q28b">
+                            <label for="q28b">b) İlkbahar</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" name="q28" value="c" id="q28c">
+                            <label for="q28c">c) Yaz</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" name="q28" value="d" id="q28d">
+                            <label for="q28d">d) Sonbahar</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <h3>29. "Otoño" Türkçe karşılığı nedir? (3 puan)</h3>
+                    <div class="options">
+                        <div class="option">
+                            <input type="radio" name="q29" value="a" id="q29a">
+                            <label for="q29a">a) İlkbahar</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" name="q29" value="b" id="q29b">
+                            <label for="q29b">b) Yaz</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" name="q29" value="c" id="q29c">
+                            <label for="q29c">c) Kış</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" name="q29" value="d" id="q29d">
+                            <label for="q29d">d) Sonbahar</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <h3>Kısa Cevap Soruları (4x2=8 puan)</h3>
+                    <p style="margin-bottom: 30px; font-weight: 600; color: var(--royal-blue); font-size: 1.1rem;">Aşağıdaki soruları İspanyolca cevaplayın:</p>
+                    <div class="text-input">
+                        <div class="text-question">
+                            <label>30. Yılın en sıcak mevsimi:</label>
+                            <input type="text" id="q30" placeholder="İspanyolca cevap yazın">
+                        </div>
+                        <div class="text-question">
+                            <label>31. Yaprakların döküldüğü mevsim:</label>
+                            <input type="text" id="q31" placeholder="İspanyolca cevap yazın">
+                        </div>
+                        <div class="text-question">
+                            <label>32. Çiçeklerin açtığı mevsim:</label>
+                            <input type="text" id="q32" placeholder="İspanyolca cevap yazın">
+                        </div>
+                        <div class="text-question">
+                            <label>33. Kar yağdığı mevsim:</label>
+                            <input type="text" id="q33" placeholder="İspanyolca cevap yazın">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BÖLÜM IV: KAPSAMLI SORULAR -->
+            <div class="section">
+                <h2>🎯 BÖLÜM IV: KAPSAMLI SORULAR - 20 puan</h2>
+                
+                <div class="question">
+                    <h3>Cümle Tamamlama Soruları (5x2=10 puan)</h3>
+                    <p style="margin-bottom: 30px; font-weight: 600; color: var(--light-blue); font-size: 1.1rem;">Aşağıdaki cümlelerdeki boşlukları doldurun:</p>
+                    <div class="text-input">
+                        <div class="text-question">
+                            <label>34. Hoy es _____ (bugün pazartesi):</label>
+                            <input type="text" id="q34" placeholder="Boşluğu doldurun">
+                        </div>
+                        <div class="text-question">
+                            <label>35. Mi cumpleaños es en _____ (benim doğum günüm mayısta):</label>
+                            <input type="text" id="q35" placeholder="Boşluğu doldurun">
+                        </div>
+                        <div class="text-question">
+                            <label>36. En _____ hace mucho calor (yazın çok sıcak oluyor):</label>
+                            <input type="text" id="q36" placeholder="Boşluğu doldurun">
+                        </div>
+                        <div class="text-question">
+                            <label>37. Los _____ no voy al trabajo (hafta sonları işe gitmiyorum):</label>
+                            <input type="text" id="q37" placeholder="Boşluğu doldurun">
+                        </div>
+                        <div class="text-question">
+                            <label>38. _____ es el primer mes del año (ocak yılın ilk ayıdır):</label>
+                            <input type="text" id="q38" placeholder="Boşluğu doldurun">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <h3>39. Ayları kronolojik sıraya koyunuz (5 puan)</h3>
+                    <p style="margin-bottom: 25px; font-weight: 600; color: var(--light-blue); font-size: 1.1rem;"><strong>Verilen aylar:</strong> diciembre - abril - enero - septiembre - junio</p>
+                    <div class="text-question">
+                        <label>Doğru kronolojik sıra:</label>
+                        <input type="text" id="q39" placeholder="Virgülle ayırarak yazın (ör: enero, abril, junio...)">
+                    </div>
+                </div>
+
+                <div class="question">
+                    <h3>40. Günleri hafta sırasına göre diziniz (5 puan)</h3>
+                    <p style="margin-bottom: 25px; font-weight: 600; color: var(--light-blue); font-size: 1.1rem;"><strong>Verilen günler:</strong> viernes - lunes - miércoles - domingo - sábado</p>
+                    <div class="text-question">
+                        <label>Doğru hafta sırası:</label>
+                        <input type="text" id="q40" placeholder="Virgülle ayırarak yazın (ör: lunes, martes, miércoles...)">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="buttons">
+            <button class="btn btn-primary" onclick="calculateScore()">📊 Puanımı Hesapla</button>
+            <button class="btn btn-secondary" onclick="resetTest()">🔄 Testi Sıfırla</button>
+        </div>
+
+        <div class="results" id="results">
+            <h2>🎉 Test Sonucunuz</h2>
+            <div class="score" id="scoreDisplay">0/100</div>
+            <div class="grade" id="gradeDisplay">-</div>
+            <p id="detailedResults"></p>
+        </div>
+    </div>
+
+    <script>
+        // Timer functionality
+        let timeLeft = 45 * 60;
+        let timerInterval;
+        let isTimerRunning = false;
+
+        function startTimer() {
+            if (!isTimerRunning) {
+                isTimerRunning = true;
+                timerInterval = setInterval(() => {
+                    timeLeft--;
+                    updateTimerDisplay();
+                    
+                    if (timeLeft === 300) {
+                        showNotification('⚠️ 5 dakika kaldı!', 'warning');
+                    }
+                    
+                    if (timeLeft === 60) {
+                        showNotification('🚨 Son 1 dakika!', 'danger');
+                    }
+                    
+                    if (timeLeft <= 0) {
+                        clearInterval(timerInterval);
+                        showNotification('⏰ Süre doldu! Test otomatik puanlanıyor.', 'info');
+                        calculateScore();
+                    }
+                }, 1000);
+            }
+        }
+
+        function updateTimerDisplay() {
+            const minutes = Math.floor(timeLeft / 60);
+            const seconds = timeLeft % 60;
+            const timerElement = document.getElementById('timer');
+            
+            if (timeLeft <= 300) {
+                timerElement.style.borderColor = '#ff8c42';
+                timerElement.style.color = '#ff8c42';
+            }
+            
+            timerElement.textContent = 
+                `⏱️ ${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
+        }
+
+        function showNotification(message, type = 'info') {
+            const notification = document.createElement('div');
+            notification.style.cssText = `
+                position: fixed;
+                top: 100px;
+                right: 25px;
+                padding: 20px 25px;
+                border-radius: 10px;
+                color: white;
+                font-weight: 700;
+                font-size: 16px;
+                z-index: 10000;
+                max-width: 300px;
+                box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            `;
+            
+            const colors = {
+                info: '#4a90e2',
+                warning: '#ff8c42',
+                danger: '#ff6b35',
+                success: '#ffd700'
+            };
+            
+            notification.style.background = colors[type] || colors.info;
+            notification.textContent = message;
+            
+            document.body.appendChild(notification);
+            
+            setTimeout(() => {
+                if (document.body.contains(notification)) {
+                    document.body.removeChild(notification);
+                }
+            }, 4000);
+        }
+
+        // Initialize
+        document.getElementById('testDate').value = new Date().toISOString().split('T')[0];
+
+        window.addEventListener('load', function() {
+            startTimer();
+            showNotification('📚 Test başladı! Başarılar!', 'success');
+            
+            const savedName = localStorage.getItem('vabien_test_student');
+            if (savedName) {
+                document.getElementById('studentName').value = savedName;
+            }
+        });
+
+        // Answer key - BALANCED distribution
+        const answers = {
+            // BÖLÜM I - Perfect distribution: a=1, b=1, c=2, d=1
+            q1: 'c', // lunes (Pazartesi) 
+            q2: 'b', // domingo = Pazar  
+            q3: 'c', // sábado (hafta sonu)
+            q4: 'd', // jueves = Perşembe
+            q5: 'a', // domingo (alfabetik sıra)
+            
+            // Text answers
+            q6: 'lunes',
+            q7: 'martes', 
+            q8: 'viernes',
+            q9: 'sábado',
+            q10: 'domingo',
+            
+            // BÖLÜM II - Matching
+            q11: 'c', // enero = Ocak
+            q12: 'd', // marzo = Mart  
+            q13: 'f', // mayo = Mayıs
+            q14: 'a', // junio = Haziran
+            q15: 'e', // agosto = Ağustos
+            q16: 'b', // septiembre = Eylül
+            q17: 'i', // octubre = Ekim
+            q18: 'h', // noviembre = Kasım
+            q19: 'g', // diciembre = Aralık
+            q20: 'j', // febrero = Şubat
+            
+            // Translation
+            q21: 'abril',
+            q22: 'julio',
+            q23: 'septiembre', 
+            q24: 'noviembre',
+            q25: 'febrero',
+            
+            // BÖLÜM III - Perfect distribution: a=1, b=1, c=1, d=1
+            q26: 'a', // primavera = İlkbahar
+            q27: 'b', // invierno = Kış  
+            q28: 'c', // verano = Yaz
+            q29: 'd', // otoño = Sonbahar
+            
+            // Short answers
+            q30: 'verano',
+            q31: 'otoño',
+            q32: 'primavera', 
+            q33: 'invierno',
+            
+            // BÖLÜM IV
+            q34: 'lunes',
+            q35: 'mayo',
+            q36: 'verano',
+            q37: 'fines de semana',
+            q38: 'enero',
+            q39: 'enero, abril, junio, septiembre, diciembre',
+            q40: 'lunes, miércoles, viernes, sábado, domingo'
+        };
+
+        // Points for each question
+        const points = {
+            q1: 3, q2: 3, q3: 3, q4: 3, q5: 3,
+            q6: 2, q7: 2, q8: 2, q9: 2, q10: 2,
+            q11: 2, q12: 2, q13: 2, q14: 2, q15: 2,
+            q16: 2, q17: 2, q18: 2, q19: 2, q20: 2,
+            q21: 3, q22: 3, q23: 3, q24: 3, q25: 3,
+            q26: 3, q27: 3, q28: 3, q29: 3,
+            q30: 2, q31: 2, q32: 2, q33: 2,
+            q34: 2, q35: 2, q36: 2, q37: 2, q38: 2,
+            q39: 5, q40: 5
+        };
+
+        function calculateScore() {
+            clearInterval(timerInterval);
+            isTimerRunning = false;
+            
+            let totalScore = 0;
+            let correctAnswers = 0;
+            let totalQuestions = Object.keys(answers).length;
+            let sectionScores = { section1: 0, section2: 0, section3: 0, section4: 0 };
+
+            for (let question in answers) {
+                let userAnswer;
+                let correctAnswer = answers[question].toLowerCase().trim();
+                
+                if (question.startsWith('q') && (parseInt(question.substring(1)) <= 5 || 
+                    [26, 27, 28, 29].includes(parseInt(question.substring(1))))) {
+                    const radios = document.getElementsByName(question);
+                    for (let radio of radios) {
+                        if (radio.checked) {
+                            userAnswer = radio.value;
+                            break;
+                        }
+                    }
+                } else if ([11, 12, 13, 14, 15, 16, 17, 18, 19, 20].includes(parseInt(question.substring(1)))) {
+                    userAnswer = document.getElementById(question).value;
+                } else {
+                    userAnswer = document.getElementById(question).value.toLowerCase().trim();
+                    
+                    if (question === 'q39' || question === 'q40') {
+                        userAnswer = userAnswer.replace(/\s+/g, ' ').replace(/,\s+/g, ', ');
+                    }
+                }
+
+                if (userAnswer === correctAnswer) {
+                    totalScore += points[question];
+                    correctAnswers++;
+                    
+                    const qNum = parseInt(question.substring(1));
+                    if (qNum <= 10) sectionScores.section1 += points[question];
+                    else if (qNum <= 25) sectionScores.section2 += points[question];
+                    else if (qNum <= 33) sectionScores.section3 += points[question];
+                    else sectionScores.section4 += points[question];
+                }
+            }
+
+            let grade, gradeColor;
+            if (totalScore >= 90) {
+                grade = '🏆 Mükemmel (Excelente)';
+                gradeColor = '#ffd700';
+                showNotification('🎉 Mükemmel sonuç!', 'success');
+            } else if (totalScore >= 80) {
+                grade = '⭐ Çok İyi (Muy bien)';
+                gradeColor = '#4a90e2';
+                showNotification('⭐ Harika performans!', 'success');
+            } else if (totalScore >= 70) {
+                grade = '👍 İyi (Bien)';
+                gradeColor = '#ff8c42';
+                showNotification('👍 İyi sonuç!', 'info');
+            } else if (totalScore >= 60) {
+                grade = '✅ Yeterli (Suficiente)';
+                gradeColor = '#ff8c42';
+                showNotification('✅ Geçer not!', 'warning');
+            } else {
+                grade = '💪 Yetersiz (Insuficiente)';
+                gradeColor = '#ff6b35';
+                showNotification('💪 Tekrar dene!', 'warning');
+            }
+
+            document.getElementById('scoreDisplay').textContent = `${totalScore}/100`;
+            const gradeElement = document.getElementById('gradeDisplay');
+            gradeElement.textContent = grade;
+            gradeElement.style.background = gradeColor;
+            gradeElement.style.color = totalScore >= 60 ? '#1a1a1a' : '#ffffff';
+            
+            const successRate = Math.round((correctAnswers/totalQuestions)*100);
+            const studentName = document.getElementById('studentName').value || 'Öğrenci';
+            
+            document.getElementById('detailedResults').innerHTML = 
+                `📋 <strong>${studentName}</strong> - Detaylı Sonuç Raporu<br><br>
+                 ✅ Doğru Cevap: <strong>${correctAnswers}/${totalQuestions}</strong><br>
+                 📊 Başarı Oranı: <strong>%${successRate}</strong><br><br>
+                 📅 Günler Bölümü: <strong>${sectionScores.section1}/25</strong><br>
+                 🗓️ Aylar Bölümü: <strong>${sectionScores.section2}/35</strong><br>
+                 🌸 Mevsimler Bölümü: <strong>${sectionScores.section3}/20</strong><br>
+                 🎯 Kapsamlı Sorular: <strong>${sectionScores.section4}/20</strong><br><br>
+                 🏫 <strong>VaBien Akademi</strong> - İspanyolca Seviye Testi<br>
+                 📅 Test Tarihi: ${new Date().toLocaleDateString('tr-TR')}`;
+            
+            document.getElementById('results').style.display = 'block';
+            document.getElementById('results').scrollIntoView({ 
+                behavior: 'smooth',
+                block: 'center'
+            });
+        }
+
+        function resetTest() {
+            if (!confirm('🔄 Testi sıfırlamak istediğinizden emin misiniz?')) {
+                return;
+            }
+            
+            const inputs = document.querySelectorAll('input[type="radio"], input[type="text"], select');
+            inputs.forEach(input => {
+                if (input.type === 'radio') {
+                    input.checked = false;
+                } else if (input.type === 'text' && !input.readOnly) {
+                    input.value = '';
+                } else if (input.tagName === 'SELECT') {
+                    input.selectedIndex = 0;
+                }
+            });
+
+            document.getElementById('results').style.display = 'none';
+
+            clearInterval(timerInterval);
+            isTimerRunning = false;
+            timeLeft = 45 * 60;
+            const timerElement = document.getElementById('timer');
+            timerElement.style.borderColor = '#ffd700';
+            timerElement.style.color = '#ffd700';
+            updateTimerDisplay();
+            startTimer();
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            showNotification('🔄 Test sıfırlandı!', 'success');
+        }
+
+        setInterval(() => {
+            const studentName = document.getElementById('studentName').value;
+            if (studentName) {
+                localStorage.setItem('vabien_test_student', studentName);
+            }
+        }, 5000);
+
+        window.addEventListener('beforeunload', function (e) {
+            if (isTimerRunning && timeLeft < 45 * 60) {
+                e.preventDefault();
+                e.returnValue = '📚 Test devam ediyor. Çıkmak istediğinizden emin misiniz?';
+            }
+        });
+
+        document.addEventListener('keydown', function(e) {
+            if (e.ctrlKey && e.key === 'Enter') {
+                calculateScore();
+            }
+            if (e.ctrlKey && e.key === 'r') {
+                e.preventDefault();
+                resetTest();
+            }
+        });
+    </script>
+</body>
+</html>
